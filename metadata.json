@@ -1,0 +1,8 @@
+{
+  "name": "YATISH AI APPS HUB",
+  "description": "My AI Applications Library - Manage Gemini Canvas, AI Studio, Web Apps & Links in one click with Gujarati, Hindi & English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
